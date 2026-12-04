@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biologia medica</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/cell.css">
+<link rel="stylesheet" href="css/division.css">
+<link rel="stylesheet" href="css/genetics.css">
+<link rel="stylesheet" href="css/parasites.css">
+<link rel="stylesheet" href="css/onto.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="helix" aria-hidden="true"></span>
+    <span class="brand-la">Biologia medica</span>
+    <span class="brand-ru" data-i18n="brandSub"></span>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div class="top-right">
+    <div class="lang" role="group" data-i18n-aria="langAria">
+      <button data-lang="ru" aria-pressed="true">RU</button><button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="link-btn" id="aboutBtn" data-i18n="about"></button>
+  </div>
+</header>
+<div id="pages"></div>
+<footer class="foot" data-i18n="foot"></footer>
+<dialog id="aboutDlg">
+  <div data-i18n-html="aboutHtml"></div>
+  <button class="primary" id="aboutClose" data-i18n="close"></button>
+</dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

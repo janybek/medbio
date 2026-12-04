@@ -1,0 +1,111 @@
+/* Раздел «Деление» */
+.dv-f { font-weight: 700; letter-spacing: .02em; }
+
+/* --- Корешок лука --- */
+.dv-scope { display: contents; }
+.dv-legend { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 8px; }
+.dv-legend li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: start; font-size: 14px; line-height: 1.35; }
+.dv-legend .muted { font-size: 12.5px; }
+.dv-icon { width: 64px; height: 52px; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.dv-schem { margin-top: 4px; }
+.dv-target { font-size: 17px; margin: 2px 0 10px; padding: 10px 12px; background: var(--green-soft); border-radius: 10px; }
+.dv-target b { font-size: 19px; }
+.dv-btns { margin-top: 14px; }
+.dv-steps { padding-left: 20px; margin: 0 0 10px; font-size: 14px; }
+.dv-steps li { margin-bottom: 4px; }
+.dv-formula { font-size: 15px; padding: 8px 10px; background: var(--paper); border-radius: 8px; margin: 0 0 12px; }
+.dv-count { font-size: 15px; line-height: 1.7; margin: 10px 0 4px; }
+.dv-count .num { font-size: 18px; }
+.dv-warn { color: var(--bad); font-weight: 600; }
+.dv-mi { border-collapse: collapse; margin: 4px 0; font-size: 14px; }
+.dv-mi td { padding: 3px 10px 3px 0; vertical-align: top; }
+.dv-mi td.num { font-size: 14px; }
+
+/* --- Митоз и мейоз по шагам --- */
+.dv-seq .bench { gap: 12px; }
+.dv-modes { display: flex; flex-wrap: wrap; gap: 6px; }
+.dv-mode { border: 1px solid rgba(255,255,255,.25); background: transparent; color: var(--bench-ink); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
+.dv-mode[aria-selected="true"] { background: var(--gold); border-color: var(--gold); color: var(--bench); }
+.dv-play { flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.dv-stage { min-height: 380px; }
+.dv-ov { position: absolute; left: 14px; top: 10px; font-size: 16px; color: #fff; pointer-events: none; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.dv-ov b { font-size: 18px; }
+.dv-ov .dv-f { color: #F3D48A; font-size: 18px; }
+.dv-ctrl { display: grid; grid-template-columns: auto auto auto minmax(0, 1fr); gap: 8px; align-items: center; }
+.dv-ctrl .ghost-btn { background: transparent; color: var(--bench-ink); border-color: rgba(255,255,255,.3); padding: 8px 12px; font-size: 14px; }
+.dv-ctrl .primary { background: var(--gold); color: var(--bench); min-width: 112px; }
+.dv-ctrl .primary:hover { background: #D9B877; }
+.dv-ctrl input { width: 100%; accent-color: var(--gold); }
+.dv-cap { margin: 0; font-size: 13px; color: var(--bench-soft); line-height: 1.6; }
+.dv-sw { display: inline-block; width: 18px; height: 7px; border-radius: 4px; background: var(--c); margin-right: 3px; vertical-align: middle; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+
+.dv-stname { font-size: 22px; font-weight: 700; line-height: 1.2; }
+.dv-la { margin: 2px 0 8px; color: var(--ink-soft); font-size: 16px; }
+.dv-frow { font-size: 15px; margin-bottom: 12px; }
+.dv-frow .dv-f { font-size: 22px; color: var(--green); margin: 0 4px; }
+.dv-ev { margin: 0 0 14px; padding-left: 18px; }
+.dv-ev li { margin-bottom: 6px; }
+.dv-list { margin: 0 0 12px; padding: 0; list-style: none; display: grid; gap: 3px; counter-reset: st; }
+.dv-list li { counter-increment: st; }
+.dv-list button { width: 100%; display: flex; justify-content: space-between; gap: 10px; align-items: center; border: 1px solid transparent; background: none; border-radius: 8px; padding: 6px 9px; text-align: left; font-size: 14px; }
+.dv-list button::before { content: counter(st); font: 12px var(--num); color: var(--ink-soft); width: 18px; flex: none; }
+.dv-list button span:first-of-type { flex: 1; }
+.dv-list button:hover { border-color: var(--line); }
+.dv-list button[aria-current="step"] { background: var(--ink); color: #fff; }
+.dv-list button[aria-current="step"]::before { color: #cfd8d3; }
+.dv-list .dv-f { font-size: 13.5px; font-weight: 600; }
+
+/* карточки */
+.dv-cards { flex: 1; }
+.dv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-content: start; }
+.dv-card { position: relative; padding: 0; border: 2px solid rgba(255,255,255,.14); background: radial-gradient(ellipse at 50% 40%, #213832, var(--bench)); border-radius: 12px; overflow: hidden; }
+.dv-card canvas { display: block; width: 100%; height: auto; }
+.dv-card:hover { border-color: rgba(255,255,255,.4); }
+.dv-card.right { border-color: #5FC08A; }
+.dv-card.wrong { border-color: #E8775A; }
+.dv-badge { position: absolute; left: 8px; top: 8px; width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: var(--bench); font-weight: 700; font-size: 18px; display: grid; place-items: center; }
+.dv-fix { position: absolute; left: 0; right: 0; bottom: 0; padding: 5px 8px; background: rgba(184,64,30,.92); color: #fff; font-size: 13px; text-align: left; }
+.dv-fix.ok { background: rgba(46,125,79,.92); }
+.dv-cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
+.dv-cmp figure { margin: 0; background: radial-gradient(ellipse at 50% 40%, #213832, var(--bench)); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); }
+.dv-cmp canvas { display: block; width: 100%; height: auto; }
+.dv-cmp figcaption { padding: 8px 12px 12px; font-size: 14px; color: var(--bench-ink); }
+
+/* тесты в панели */
+.dv-qh { font-weight: 600; margin: 12px 0 6px; }
+.dv-fopts { display: flex; flex-wrap: wrap; gap: 6px; }
+.dv-fopts button { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 8px 12px; font-size: 16px; font-weight: 600; min-width: 64px; }
+.dv-fopts button:hover:not(:disabled) { border-color: var(--ink); }
+.dv-fopts button:disabled { opacity: 1; }
+.dv-fopts button.right { border-color: var(--ok); background: #E3F1E8; }
+.dv-fopts button.wrong { border-color: var(--bad); background: #F8E4DC; }
+.result .muted { font-weight: 400; font-size: 13px; }
+.dv-tf { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.dv-tf li { padding: 8px 10px; border-radius: 10px; background: var(--paper); border-left: 4px solid transparent; }
+.dv-tf li.ok { border-left-color: var(--ok); }
+.dv-tf li.bad { border-left-color: var(--bad); }
+.dv-tf p { margin: 0 0 6px; }
+.dv-tf .ghost-btn { min-width: 92px; padding: 7px 12px; }
+.dv-tf .ghost-btn.right { border-color: var(--ok); background: #E3F1E8; opacity: 1; }
+.dv-tf .ghost-btn.wrong { border-color: var(--bad); background: #F8E4DC; opacity: 1; }
+.dv-why { font-size: 13.5px; color: var(--ink-soft); margin-top: 6px !important; }
+
+@media (max-width: 1100px) {
+  .dv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .dv-onion > .panel:first-child { order: 2; }
+  .dv-stage { min-height: 300px; }
+  .dv-ctrl { grid-template-columns: 1fr 1fr 1fr; }
+  .dv-ctrl input { grid-column: 1 / -1; height: 30px; }
+  .dv-ctrl .ghost-btn, .dv-ctrl .primary { padding: 11px 8px; min-width: 0; }
+  .dv-mode { padding: 9px 13px; }
+  .dv-ov { font-size: 14px; left: 10px; top: 8px; }
+  .dv-ov b, .dv-ov .dv-f { font-size: 15px; }
+  .dv-grid { gap: 8px; }
+  .dv-cmp { grid-template-columns: 1fr; }
+  .dv-fopts button { padding: 10px 12px; }
+  .dv-list button { padding: 9px 9px; }
+  .dv-legend li { grid-template-columns: 56px 1fr; }
+  .dv-icon { width: 56px; height: 46px; }
+}

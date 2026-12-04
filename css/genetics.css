@@ -1,0 +1,163 @@
+/* Раздел «Генетика» */
+.gen-gt { font-family: var(--la); font-size: 1.08em; white-space: nowrap; }
+.gen-gt sup { font-size: .68em; }
+.gen-gam { font-weight: 600; }
+.gen-frac { font-family: var(--num); font-size: .88em; color: var(--ink-soft); }
+.gen-sx { font-weight: 700; }
+.gen-sx-f { color: #A2405F; }
+.gen-sx-m { color: #2F5F9A; }
+
+/* ---------- Решётка Пеннета ---------- */
+.gen-pun .sheet { display: grid; gap: 14px; align-content: start; }
+.gen-toprow { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: flex-end; justify-content: space-between; }
+.gen-levels { margin: 0; }
+.gen-topright { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.gen-topright .q-score { margin: 0; }
+.gen-cond p { margin: 6px 0; }
+.gen-intro { font-size: 15px; }
+.gen-legend { font-size: 14px; }
+.gen-al { display: inline-block; margin-top: 2px; }
+.gen-parents { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+.gen-parents li { padding: 8px 12px; background: var(--paper); border-radius: 8px; }
+.gen-trn { color: var(--ink-soft); font-style: italic; }
+.gen-q { font-size: 15.5px; }
+.gen-step { scroll-margin-top: 10px; }
+.gen-stephead { display: flex; align-items: center; gap: 10px; }
+.gen-stephead h3 { margin: 0; font-size: 16px; }
+.gen-badge { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+.gen-badge.ok { background: #E3F1E8; color: var(--ok); }
+.gen-badge.bad { background: #F8E4DC; color: var(--bad); }
+.gen-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; margin-top: 8px; }
+.gen-ptitle { font-weight: 600; margin-bottom: 6px; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.gen-gtchips { margin-bottom: 8px; }
+.gen-gtchips legend { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+.gen-gtchips label, .gen-step .chips label { min-width: 52px; text-align: center; padding: 6px 12px; }
+.gen-step .chips label.right .gen-gt, .gen-step .chips label.wrong .gen-gt { color: var(--ink); }
+.gen-btns { margin-top: 10px; }
+.gen-palette { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; padding: 8px; background: var(--paper); border-radius: 10px; }
+.gen-pal { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 6px 12px; min-width: 56px; min-height: 40px; }
+.gen-pal.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.gen-gridwrap { overflow-x: auto; }
+.gen-grid { border-collapse: separate; border-spacing: 4px; margin: 4px 0; }
+.gen-grid th { font-weight: 400; padding: 4px 8px; background: var(--green-soft); border-radius: 6px; min-width: 56px; }
+.gen-grid th.gen-corner { background: none; font-size: 13px; color: var(--ink-soft); }
+.gen-cell { width: 100%; min-width: 74px; min-height: 52px; border: 1.5px dashed var(--line); background: #fff; border-radius: 8px; padding: 4px 6px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; }
+.gen-cell:hover:not(:disabled) { border-color: var(--ink-soft); }
+.gen-cell.set { border-style: solid; border-color: var(--ink-soft); }
+.gen-cell:disabled { opacity: 1; }
+.gen-cell.right { border-style: solid; border-color: #B7D5C2; }
+.gen-cell.wrong { border-style: solid; border-color: var(--bad); background: #FBEDE7; }
+.gen-cell.hit { background: #F6EBCB; border-color: var(--gold); }
+.gen-empty { color: #AAB6B0; font-size: 18px; }
+.gen-was { font-size: 12px; color: var(--bad); font-family: var(--la); }
+.gen-ph { font-size: 11.5px; color: var(--ink-soft); line-height: 1.2; }
+.gen-opts { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.gen-opts button { min-height: 44px; }
+
+/* ---------- Родословные ---------- */
+.gen-pedstage { align-items: stretch; }
+.gen-pedcard { padding: 10px; }
+.gen-pedscroll { overflow-x: auto; }
+.gen-pedsvg { display: block; width: 100%; max-height: 66vh; }
+.gen-ln { stroke: var(--ink); stroke-width: 1.6; fill: none; }
+.gen-ind { fill: #fff; stroke: var(--ink); stroke-width: 1.8; }
+.gen-ind.aff { fill: var(--ink); }
+.gen-dot { fill: var(--ink); }
+.gen-half { fill: var(--ink); stroke: none; }
+.gen-mark { fill: none; stroke: var(--gold); stroke-width: 3; stroke-dasharray: 5 3; }
+.gen-roman { font: 600 16px var(--la); fill: var(--ink-soft); }
+.gen-num { font: 13px var(--num); fill: var(--ink-soft); text-anchor: middle; }
+.gen-schem { margin: 6px 0 0; font-size: 12px; }
+.gen-pedlegend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 13px; }
+.gen-pedlegend .h { width: 100%; margin: 0; }
+.gen-lgi { display: inline-flex; align-items: center; gap: 6px; }
+.gen-lgtext { color: var(--ink-soft); }
+.gen-modeopts button { min-height: 44px; font-weight: 600; }
+.gen-sub { font-weight: 600; margin: 10px 0 0; }
+.gen-whynot { margin: 8px 0 0; }
+.gen-check { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 14px; }
+.gen-check input { width: 18px; height: 18px; accent-color: var(--green); }
+.gen-extra { margin-top: 14px; }
+.gen-extra p { margin: 0 0 10px; }
+.gen-opts5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.gen-opts5 button { text-align: center; padding: 9px 4px; font-family: var(--num); }
+.gen-ped .result ul ul { padding-left: 16px; margin-top: 4px; }
+
+/* ---------- Кариотип ---------- */
+.gen-karbench { position: relative; }
+.gen-karwork { display: grid; grid-template-columns: minmax(280px, 430px) minmax(0, 1fr); gap: 14px; align-items: start; }
+.gen-spread, .gen-kgram { padding: 10px 12px; }
+.gen-kh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+.gen-kh .h { margin: 0; }
+.gen-spreadsvg { display: block; width: 100%; height: auto; }
+.gen-field { fill: #EEF0EC; stroke: #D5DBD5; }
+.kc { cursor: pointer; touch-action: none; }
+.khit { fill: transparent; }
+.kc:hover .khit { fill: rgba(47, 122, 92, .1); }
+.kc.sel .khit { fill: rgba(201, 164, 92, .35); stroke: var(--gold); stroke-width: 1.5; }
+.karm { fill: #DCD8CE; stroke: #3A3A44; stroke-width: .8; }
+.kband { fill: #26252E; }
+.kcen { fill: #8C877C; stroke: #3A3A44; stroke-width: .6; }
+.ksis { stroke: rgba(255,255,255,.55); stroke-width: .6; }
+.kstalk { stroke: #4A4A55; stroke-width: .7; }
+.ksat { fill: #CFCAC0; stroke: #4A4A55; stroke-width: .6; }
+.krow { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.krow:last-of-type { border-bottom: 0; }
+.kgrp { display: flex; flex-direction: column; }
+.kgl { font: 600 12px var(--ui); color: var(--ink-soft); letter-spacing: .05em; margin-bottom: 2px; }
+.kslots { display: flex; gap: 4px; }
+.kslot { min-width: 40px; border-radius: 8px; padding: 2px 3px 0; display: flex; flex-direction: column; align-items: center; cursor: default; }
+.kslot.armed { cursor: pointer; background: rgba(47, 122, 92, .07); outline: 1px dashed rgba(47, 122, 92, .45); }
+.kslot.armed:hover, .kslot.over { background: rgba(201, 164, 92, .25); }
+.kslot-ch { display: flex; gap: 2px; align-items: flex-start; justify-content: center; }
+.kslot-n { font-size: 12px; color: var(--ink-soft); border-top: 1.5px solid var(--ink-soft); width: 100%; text-align: center; margin-top: 2px; }
+.kmini { border: 0; background: none; padding: 1px; border-radius: 4px; line-height: 0; touch-action: none; }
+.kmini.sel { background: rgba(201, 164, 92, .45); }
+.kmini.right { background: rgba(46, 125, 79, .18); }
+.kmini.wrong { background: rgba(181, 64, 30, .3); outline: 1.5px solid var(--bad); }
+.kghost { position: fixed; z-index: 50; pointer-events: none; transform: translate(-50%, -50%); opacity: .85; }
+.gen-picker { position: sticky; bottom: 8px; z-index: 5; display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--gold);
+  border-radius: 12px; padding: 10px 12px; box-shadow: 0 10px 30px rgba(15, 29, 26, .18); }
+.kp-prev { flex: none; padding: 4px 8px; background: var(--paper); border-radius: 8px; line-height: 0; }
+.kp-main { flex: 1; min-width: 0; display: grid; gap: 8px; }
+.kp-t { font-weight: 600; font-size: 14px; }
+.kp-nums { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; }
+.kp-nums button { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 7px 0; font-size: 14px; }
+.kp-nums button:hover { border-color: var(--ink); background: var(--green-soft); }
+.gen-kmode { margin: 0; }
+.gen-kartool { display: grid; gap: 8px; margin-bottom: 12px; }
+.gen-kartool .task { margin: 0; color: var(--ink); }
+.gen-karwork.idmode { grid-template-columns: minmax(0, 1fr); }
+.gen-arrres { font-size: 14px; font-weight: 600; }
+.gen-arrres.ok { color: var(--ok); }
+.gen-arrres.bad { color: var(--bad); }
+.gen-done { color: var(--ok); font-weight: 600; }
+.gen-ident { margin-top: 12px; }
+.gen-ident.locked { opacity: .75; }
+.gen-ident .chips label.num { font-family: var(--num); }
+.gen-groups ul { padding-left: 18px; }
+
+@media (max-width: 1100px) {
+  .gen-karwork { grid-template-columns: 1fr; }
+  .gen-spread { max-width: 480px; width: 100%; justify-self: center; }
+}
+@media (max-width: 760px) {
+  .gen-two { grid-template-columns: 1fr; }
+  .gen-cell { min-width: 58px; min-height: 48px; padding: 3px; }
+  .gen-grid { border-spacing: 3px; }
+  .gen-grid th { min-width: 44px; padding: 4px; }
+  .gen-opts { grid-template-columns: 1fr 1fr; }
+  .gen-opts5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .gen-pedsvg { max-height: none; }
+  .krow { gap: 4px 8px; }
+  .kslots { gap: 2px; }
+  .kslot { min-width: 30px; padding: 2px 1px 0; }
+  .kp-nums { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .kp-nums button { padding: 9px 0; }
+  .gen-picker { padding: 8px; gap: 8px; }
+}
+
+/* выбранный и проверенный вариант: показать цвет проверки, а не «выбран» */
+#page-genetics .chips label.right:has(input:checked) { background: #E3F1E8; border-color: var(--ok); color: var(--ink); box-shadow: inset 0 0 0 1px var(--ok); }
+#page-genetics .chips label.wrong:has(input:checked) { background: #F8E4DC; border-color: var(--bad); color: var(--ink); box-shadow: inset 0 0 0 1px var(--bad); }
